@@ -1,0 +1,11 @@
+C:\Flutter\todo_api\TODO.DOMAIN\bin\Debug\net8.0\TODO.DOMAIN.deps.json
+C:\Flutter\todo_api\TODO.DOMAIN\bin\Debug\net8.0\TODO.DOMAIN.dll
+C:\Flutter\todo_api\TODO.DOMAIN\bin\Debug\net8.0\TODO.DOMAIN.pdb
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.AssemblyInfoInputs.cache
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.AssemblyInfo.cs
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.csproj.CoreCompileInputs.cache
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.dll
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\refint\TODO.DOMAIN.dll
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\TODO.DOMAIN.pdb
+C:\Flutter\todo_api\TODO.DOMAIN\obj\Debug\net8.0\ref\TODO.DOMAIN.dll

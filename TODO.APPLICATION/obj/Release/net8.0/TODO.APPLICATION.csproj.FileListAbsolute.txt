@@ -1,0 +1,17 @@
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.APPLICATION.deps.json
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.APPLICATION.dll
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.APPLICATION.pdb
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.DOMAIN.dll
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.PERSISTENCE.dll
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.DOMAIN.pdb
+C:\Flutter\todo_api\TODO.APPLICATION\bin\Release\net8.0\TODO.PERSISTENCE.pdb
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.csproj.AssemblyReference.cache
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.GeneratedMSBuildEditorConfig.editorconfig
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.AssemblyInfoInputs.cache
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.AssemblyInfo.cs
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.csproj.CoreCompileInputs.cache
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APP.4D96A8D6.Up2Date
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.dll
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\refint\TODO.APPLICATION.dll
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\TODO.APPLICATION.pdb
+C:\Flutter\todo_api\TODO.APPLICATION\obj\Release\net8.0\ref\TODO.APPLICATION.dll

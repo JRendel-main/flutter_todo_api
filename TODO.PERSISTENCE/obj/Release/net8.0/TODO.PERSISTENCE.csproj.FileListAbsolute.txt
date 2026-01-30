@@ -1,0 +1,15 @@
+C:\Flutter\todo_api\TODO.PERSISTENCE\bin\Release\net8.0\TODO.PERSISTENCE.deps.json
+C:\Flutter\todo_api\TODO.PERSISTENCE\bin\Release\net8.0\TODO.PERSISTENCE.dll
+C:\Flutter\todo_api\TODO.PERSISTENCE\bin\Release\net8.0\TODO.PERSISTENCE.pdb
+C:\Flutter\todo_api\TODO.PERSISTENCE\bin\Release\net8.0\TODO.DOMAIN.dll
+C:\Flutter\todo_api\TODO.PERSISTENCE\bin\Release\net8.0\TODO.DOMAIN.pdb
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.csproj.AssemblyReference.cache
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.AssemblyInfoInputs.cache
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.AssemblyInfo.cs
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.csproj.CoreCompileInputs.cache
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PER.A76974AB.Up2Date
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.dll
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\refint\TODO.PERSISTENCE.dll
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\TODO.PERSISTENCE.pdb
+C:\Flutter\todo_api\TODO.PERSISTENCE\obj\Release\net8.0\ref\TODO.PERSISTENCE.dll

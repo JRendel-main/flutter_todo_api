@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TODO.API/TODO.API.csproj" />
+  <Project Path="TODO.APPLICATION/TODO.APPLICATION.csproj" />
+  <Project Path="TODO.DOMAIN/TODO.DOMAIN.csproj" />
+  <Project Path="TODO.PERSISTENCE/TODO.PERSISTENCE.csproj" />
+</Solution>
